@@ -82,6 +82,13 @@ section {
     border-radius: 10px;
 }
 
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
 .card h3 {
     margin-top: 0;
     color: #111827;
@@ -180,3 +187,4 @@ footer .social-link:hover {
         height: 120px;
     }
 }
+
